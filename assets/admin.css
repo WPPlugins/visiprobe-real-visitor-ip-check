@@ -1,0 +1,17 @@
+.vprb-verdict{display:flex;gap:16px;align-items:flex-start;border-left:6px solid #787c82;background:#fff;padding:12px 16px;margin:16px 0;max-width:900px;box-shadow:0 1px 1px rgba(0,0,0,.04)}
+.vprb-verdict h2{margin:0 0 6px}
+.vprb-badge{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#787c82;color:#fff;font-weight:700;font-size:18px}
+.vprb-state-a{border-color:#2271b1}.vprb-state-a .vprb-badge{background:#2271b1}
+.vprb-state-b{border-color:#00a32a}.vprb-state-b .vprb-badge{background:#00a32a}
+.vprb-state-c{border-color:#d63638}.vprb-state-c .vprb-badge{background:#d63638}
+.vprb-state-d{border-color:#dba617}.vprb-state-d .vprb-badge{background:#dba617}
+.vprb-note{color:#50575e;font-style:italic}
+.vprb-scroll{overflow-x:auto;max-width:900px}
+.vprb-table code{word-break:break-all}
+.vprb-compare{max-width:900px;padding:8px 12px;background:#fff;border-left:4px solid #787c82}
+.vprb-compare-match{border-color:#00a32a}.vprb-compare-mismatch{border-color:#d63638}
+.vprb-copy-status{margin-left:10px;color:#00a32a}
+#vprb-report{max-width:900px}
+.vprb-intro{max-width:900px;font-size:14px}
+.vprb-wrap .form-table{max-width:900px}
+.vprb-pro-section{max-width:900px;margin-top:24px}

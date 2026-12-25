@@ -1,0 +1,455 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Visiprobe package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Visiprobe – Real Visitor IP Check 1.2.2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 12:10+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: visiprobe.php:52
+msgid "Diagnose"
+msgstr ""
+
+#: visiprobe.php:53 admin/views/diagnostics.php:23
+msgid "Settings"
+msgstr ""
+
+#: admin/class-vprb-admin-page.php:70 admin/class-vprb-admin-page.php:71
+#: admin/class-vprb-admin-page.php:84 admin/class-vprb-admin-page.php:85
+#: admin/views/diagnostics.php:19
+msgid "Visiprobe"
+msgstr ""
+
+#: admin/class-vprb-admin-page.php:104
+msgid ""
+"The coloured badge summarises what this request tells us about your proxy or "
+"CDN set-up:"
+msgstr ""
+
+#: admin/class-vprb-admin-page.php:105
+msgid ""
+"Direct connection. No proxy headers were seen and REMOTE_ADDR is the visitor "
+"IP."
+msgstr ""
+
+#: admin/class-vprb-admin-page.php:106
+msgid ""
+"Proxy headers are present and REMOTE_ADDR is already the real visitor IP "
+"(your host restores it). A security-plugin warning asking for a header "
+"instead is likely a false alarm."
+msgstr ""
+
+#: admin/class-vprb-admin-page.php:107
+msgid ""
+"REMOTE_ADDR is a Cloudflare (or custom proxy) address, so PHP does not see "
+"your visitors. This is a real problem to fix."
+msgstr ""
+
+#: admin/class-vprb-admin-page.php:108
+msgid ""
+"Inconclusive. The headers do not confirm REMOTE_ADDR, another proxy sits in "
+"the chain, or REMOTE_ADDR is a private address; ask your host which header "
+"carries the visitor IP."
+msgstr ""
+
+#: admin/class-vprb-admin-page.php:114
+msgid "Reading the verdict"
+msgstr ""
+
+#: admin/class-vprb-admin-page.php:119
+msgid ""
+"The report on the Diagnostics tab is meant for support forums. By default "
+"the last two parts of every IP address are hidden in it. Turn this off in "
+"Settings if a support person needs the full addresses."
+msgstr ""
+
+#: admin/class-vprb-admin-page.php:120
+msgid ""
+"This plugin only reads what the server and Wordfence report. It never "
+"changes Wordfence and makes no outside requests."
+msgstr ""
+
+#: admin/class-vprb-admin-page.php:125
+msgid "Settings and privacy"
+msgstr ""
+
+#: admin/class-vprb-admin-page.php:141
+msgid "Copied!"
+msgstr ""
+
+#: admin/class-vprb-admin-page.php:142
+msgid "Copy failed. Select the text and copy it manually."
+msgstr ""
+
+#: admin/class-vprb-admin-page.php:149
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: admin/class-vprb-admin-page.php:172
+msgid "You do not have permission to view this page."
+msgstr ""
+
+#: admin/views/diagnostics.php:22
+msgid "Diagnostics"
+msgstr ""
+
+#: admin/views/diagnostics.php:27
+msgid "Settings saved."
+msgstr ""
+
+#: admin/views/diagnostics.php:29
+msgid "Settings restored to their defaults."
+msgstr ""
+
+#: admin/views/diagnostics.php:34
+msgid ""
+"These options only affect this plugin's own screen and report. Nothing here "
+"changes how your site, Wordfence or your CDN behave."
+msgstr ""
+
+#: admin/views/diagnostics.php:36
+msgid ""
+"On multisite these settings apply to the whole network and can only be "
+"changed by network administrators."
+msgstr ""
+
+#: admin/views/diagnostics.php:40
+msgid "Only network administrators can change these settings."
+msgstr ""
+
+#: admin/views/diagnostics.php:48 admin/views/diagnostics.php:51
+msgid "Support report"
+msgstr ""
+
+#: admin/views/diagnostics.php:54
+msgid "Hide part of each IP address in the copied report"
+msgstr ""
+
+#: admin/views/diagnostics.php:56
+msgid ""
+"Recommended. Shows 203.0.x.x instead of the full address, so you can paste "
+"the report into a public support forum without exposing visitor or server "
+"IPs. Turn it off only if a support person asks for the full addresses."
+msgstr ""
+
+#: admin/views/diagnostics.php:57
+msgid "Default: on."
+msgstr ""
+
+#: admin/views/diagnostics.php:64
+msgid "Save settings"
+msgstr ""
+
+#: admin/views/diagnostics.php:65
+msgid "Restore all settings of this plugin to their defaults?"
+msgstr ""
+
+#: admin/views/diagnostics.php:65
+msgid "Restore defaults"
+msgstr ""
+
+#: admin/views/diagnostics.php:81
+msgid ""
+"This page shows what PHP and your proxy or CDN told WordPress about THIS "
+"request (yours, as an administrator), then explains which IP setting fits."
+msgstr ""
+
+#: admin/views/diagnostics.php:89
+msgid "Recommended \"How does Wordfence get IPs\" value:"
+msgstr ""
+
+#: admin/views/diagnostics.php:93
+msgid ""
+"Direct-origin warning: if your origin server also accepts requests that do "
+"not come through your CDN, any proxy header can be forged by the sender. "
+"Lock the origin down to your CDN where you can (host firewall or "
+"authenticated origin pulls)."
+msgstr ""
+
+#: admin/views/diagnostics.php:98
+msgid "What this request carried"
+msgstr ""
+
+#: admin/views/diagnostics.php:103
+msgid "Source"
+msgstr ""
+
+#: admin/views/diagnostics.php:104
+msgid "Raw value"
+msgstr ""
+
+#: admin/views/diagnostics.php:105
+msgid "First valid IP"
+msgstr ""
+
+#: admin/views/diagnostics.php:116
+msgid "(not set)"
+msgstr ""
+
+#: admin/views/diagnostics.php:127
+#, php-format
+msgid "REMOTE_ADDR inside the bundled Cloudflare ranges (snapshot %1$s)? %2$s"
+msgstr ""
+
+#: admin/views/diagnostics.php:129
+msgid "Yes"
+msgstr ""
+
+#: admin/views/diagnostics.php:129
+msgid "No"
+msgstr ""
+
+#: admin/views/diagnostics.php:132
+msgid ""
+"Cloudflare can add ranges over time. If the snapshot is out of date, a new "
+"Cloudflare IP could be mistaken for a real visitor IP, so treat a green "
+"verdict with care and re-check after Cloudflare announces range changes."
+msgstr ""
+
+#: admin/views/diagnostics.php:136
+msgid "Wordfence setting"
+msgstr ""
+
+#: admin/views/diagnostics.php:138
+msgid ""
+"This plugin only reads the setting. It never changes Wordfence or hides its "
+"notices."
+msgstr ""
+
+#: admin/views/diagnostics.php:141
+msgid "Copy a report for a support topic"
+msgstr ""
+
+#: admin/views/diagnostics.php:145
+msgid ""
+"IP addresses are partly hidden in this report. You can change that on the "
+"Settings tab."
+msgstr ""
+
+#: admin/views/diagnostics.php:146
+msgid ""
+"Warning: this report contains full IP addresses. Turn masking back on in the "
+"Settings tab before pasting it publicly."
+msgstr ""
+
+#: admin/views/diagnostics.php:149
+msgid "Diagnostic report"
+msgstr ""
+
+#: admin/views/diagnostics.php:152
+msgid "Copy report"
+msgstr ""
+
+#: includes/class-vprb-verdict.php:49
+msgid "Inconclusive: REMOTE_ADDR is missing or not a valid IP"
+msgstr ""
+
+#: includes/class-vprb-verdict.php:50
+msgid ""
+"PHP did not give this request a usable REMOTE_ADDR, so nothing can be "
+"recommended. Ask your host how the real visitor IP is passed to PHP."
+msgstr ""
+
+#: includes/class-vprb-verdict.php:58
+msgid "Real misconfiguration risk: REMOTE_ADDR is a Cloudflare IP"
+msgstr ""
+
+#: includes/class-vprb-verdict.php:59
+msgid ""
+"PHP sees Cloudflare, not your visitor, so every visitor would look like the "
+"same few Cloudflare addresses. Set \"How does Wordfence get IPs\" to the "
+"Cloudflare CF-Connecting-IP header, or ask your host to restore the real "
+"visitor IP at server level. Warnings about this setting are NOT false alarms "
+"on this site."
+msgstr ""
+
+#: includes/class-vprb-verdict.php:73
+msgid "Real misconfiguration risk: REMOTE_ADDR is one of your proxy addresses"
+msgstr ""
+
+#: includes/class-vprb-verdict.php:74
+msgid ""
+"PHP sees your CDN or proxy, not your visitor. Ask your provider which header "
+"carries the visitor IP and select it in your security plugin, or ask your "
+"host to restore the real visitor IP at server level."
+msgstr ""
+
+#: includes/class-vprb-verdict.php:81
+msgid "Direct connection: no proxy or CDN headers seen"
+msgstr ""
+
+#: includes/class-vprb-verdict.php:82
+msgid ""
+"This request reached PHP without any proxy headers, so REMOTE_ADDR is the "
+"visitor IP. Keep \"Use PHP's built in REMOTE_ADDR\". If you expect to be "
+"behind a CDN, this request may have bypassed it (for example a direct-to-"
+"origin or cached-bypass request)."
+msgstr ""
+
+#: includes/class-vprb-verdict.php:87
+msgid "Inconclusive: REMOTE_ADDR is a private or reserved address"
+msgstr ""
+
+#: includes/class-vprb-verdict.php:88
+msgid ""
+"A load balancer or reverse proxy of your own sits in front of PHP and "
+"REMOTE_ADDR is that internal address. The right setting depends on which "
+"proxy headers your infrastructure sets and trusts. Ask your host which "
+"header carries the visitor IP."
+msgstr ""
+
+#: includes/class-vprb-verdict.php:93
+msgid "Inconclusive: REMOTE_ADDR is public but differs from CF-Connecting-IP"
+msgstr ""
+
+#: includes/class-vprb-verdict.php:94
+msgid ""
+"REMOTE_ADDR is not in the bundled Cloudflare ranges, yet it differs from CF-"
+"Connecting-IP. That usually means another proxy or a newer Cloudflare range "
+"sits between Cloudflare and PHP. Check the bundled ranges date below and ask "
+"your host how the visitor IP is restored."
+msgstr ""
+
+#: includes/class-vprb-verdict.php:100
+msgid ""
+"Inconclusive: proxy headers do not confirm that REMOTE_ADDR is the visitor IP"
+msgstr ""
+
+#: includes/class-vprb-verdict.php:101
+msgid ""
+"Proxy headers are present, but they do not all match REMOTE_ADDR. PHP may be "
+"seeing a CDN or proxy address. Compare REMOTE_ADDR with your own public IP, "
+"then ask your host which header carries the visitor IP."
+msgstr ""
+
+#: includes/class-vprb-verdict.php:108
+msgid ""
+"Looks fine: proxy headers present and REMOTE_ADDR is already the real "
+"visitor IP"
+msgstr ""
+
+#: includes/class-vprb-verdict.php:109
+msgid ""
+"Your host appears to restore the real visitor IP before PHP runs. Keeping "
+"\"Use PHP's built in REMOTE_ADDR\" is the safer choice, because a request "
+"sent straight to your origin can fake a header but not REMOTE_ADDR. A "
+"security-plugin notice recommending a header instead is likely a false "
+"positive here, provided your origin only accepts traffic from your CDN."
+msgstr ""
+
+#: includes/class-vprb-wordfence.php:17
+msgid "Use PHP's built in REMOTE_ADDR"
+msgstr ""
+
+#: includes/class-vprb-wordfence.php:18
+msgid "Use the X-Forwarded-For HTTP header"
+msgstr ""
+
+#: includes/class-vprb-wordfence.php:19
+msgid "Use the X-Real-IP HTTP header"
+msgstr ""
+
+#: includes/class-vprb-wordfence.php:20
+msgid "Use the Cloudflare \"CF-Connecting-IP\" HTTP header"
+msgstr ""
+
+#: includes/class-vprb-wordfence.php:58
+msgid ""
+"Wordfence is not active on this site, so there is no setting to compare."
+msgstr ""
+
+#: includes/class-vprb-wordfence.php:61
+msgid ""
+"Could not read Wordfence's IP setting (a Wordfence update may have changed "
+"how it is stored). Check it under Wordfence > All Options > General "
+"Wordfence Options."
+msgstr ""
+
+#: includes/class-vprb-wordfence.php:64
+msgid "No setting can be recommended automatically for this result."
+msgstr ""
+
+#: includes/class-vprb-wordfence.php:67
+msgid ""
+"Wordfence has no explicit IP setting stored (it is using its automatic "
+"default). Open Wordfence > All Options and choose the recommended value "
+"explicitly."
+msgstr ""
+
+#: includes/class-vprb-wordfence.php:75
+#, php-format
+msgid "Wordfence is set to \"%s\", which matches the recommendation."
+msgstr ""
+
+#: includes/class-vprb-wordfence.php:81
+#, php-format
+msgid "Wordfence is set to \"%1$s\" but the recommendation is \"%2$s\"."
+msgstr ""
+
+#: pro/class-vprb-pro-ranges.php:131
+msgid "Pro: custom proxy / CDN ranges"
+msgstr ""
+
+#: pro/class-vprb-pro-ranges.php:133
+msgid "Custom ranges saved."
+msgstr ""
+
+#. translators: %d: number of rejected lines.
+#: pro/class-vprb-pro-ranges.php:140
+#, php-format
+msgid "%d line was not a valid IP or CIDR range and was skipped."
+msgid_plural "%d lines were not valid IPs or CIDR ranges and were skipped."
+msgstr[0] ""
+msgstr[1] ""
+
+#: pro/class-vprb-pro-ranges.php:148
+msgid ""
+"Add the edge or load-balancer ranges of your CDN or proxy, one per line "
+"(CIDR such as 192.0.2.0/24, or a single IP). A REMOTE_ADDR inside these "
+"ranges is reported as a proxy address, so the verdict can flag a real "
+"misconfiguration for more than Cloudflare. Only add ranges published by your "
+"provider."
+msgstr ""
+
+#: pro/class-vprb-pro-ranges.php:150
+msgid "Only network administrators can change these ranges."
+msgstr ""
+
+#: pro/class-vprb-pro-ranges.php:157
+msgid "Save ranges"
+msgstr ""
+
+#. translators: %s: site name.
+#: pro/pro-loader.php:44
+#, php-format
+msgid "[%s] Visitor IP check changed"
+msgstr ""
+
+#. translators: 1: previous state letter, 2: new state letter, 3: verdict title, 4: page URL.
+#: pro/pro-loader.php:49
+#, php-format
+msgid ""
+"The Visiprobe verdict changed from %1$s to %2$s.\n"
+"\n"
+"%3$s\n"
+"\n"
+"Review it here: %4$s"
+msgstr ""
+
+#: pro/pro-loader.php:61
+msgid ""
+"Pro: verdict change alerts are active. You will be emailed when the verdict "
+"changes (checked at most every 12 hours on an administrator page load)."
+msgstr ""
